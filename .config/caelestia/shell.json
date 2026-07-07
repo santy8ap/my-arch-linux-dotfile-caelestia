@@ -1,0 +1,19 @@
+{
+    "appearance": {
+        "transparency": {
+            "enabled": true
+        }
+    },
+    "launcher": {
+        "showOnHover": true,
+        "useFuzzy": {
+            "wallpapers": false
+        }
+    },
+    "paths": {
+        "wallpaperDir": "/home/santy/Imágenes/Wallpapers"
+    },
+    "services": {
+        "defaultPlayer": "Mozilla firefox"
+    }
+}
